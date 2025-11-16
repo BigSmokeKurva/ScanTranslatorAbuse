@@ -1,0 +1,7 @@
+{
+  "threads": 5,
+  "isRotateMode": false,
+  "compressionQuality": 70,
+  "compressionSpeed": 6,
+  "skipCompression": false
+}
